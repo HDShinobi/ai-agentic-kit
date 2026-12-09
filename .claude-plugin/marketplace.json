@@ -51,7 +51,7 @@
     {
       "name": "aak-vietnamese",
       "source": "./plugins/aak-vietnamese",
-      "description": "Native-quality, advertising-law-aware Vietnamese (vi-VN) writing — register, advertising-law linting, NFC, locale."
+      "description": "Native-quality, advertising-law-aware Vietnamese (vi-VN) writing — register, advertising-law linting, NFC, locale, plus an AI-tell humanizer."
     },
     {
       "name": "aak-ads",
