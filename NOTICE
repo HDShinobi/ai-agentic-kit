@@ -366,6 +366,17 @@ apply to the adapted portions.
   contributions are accepted through this repository. Added: a non-vendored
   acceptance harness (`.acceptance/replay_evals.py`).
 
+- viet-nhu-nguoi (https://github.com/anhnx000/viet-nhu-nguoi), Copyright (c) 2026
+  anhnx000, MIT. Vendored as `plugins/aak-vietnamese/skills/vietnamese-humanizer/`
+  from pinned commit 7a1c2fe61dc4445222bb981a2a92bd857406508c (metadata.version
+  2.28.1, 2026-11-30): `SKILL.md`, `references/`, `scripts/`, and the upstream
+  `LICENSE` and `LICENSE-humanizer` (the latter credits blader/humanizer, Copyright
+  (c) 2025 Siqi Chen, MIT), byte-identical except: the frontmatter `name` changed
+  from `viet-nhu-nguoi` to `vietnamese-humanizer` (kit naming), and one `<!-- kit -->`
+  block added after the frontmatter (states the source and routes domain copy to
+  the other `vietnamese-*` skills). Upstream `agents/openai.yaml`, plugin manifests,
+  README, CHANGELOG, `evals/`, `tests/`, `examples/` and `assets/` are not shipped.
+
 Where an upstream skill shipped a placeholder/stub library (marketing-ideas,
 marketing-psychology), the missing content was authored fresh for this project.
 

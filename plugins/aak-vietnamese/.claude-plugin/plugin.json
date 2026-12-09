@@ -1,7 +1,7 @@
 {
   "name": "aak-vietnamese",
-  "version": "2.1.1",
-  "description": "Agent Skills for native-quality Vietnamese (vi-VN) writing across landing pages, engineering and product docs, marketing and sales, regulated finance, and school and academic writing. Fixes translationese, wrong register, calqued terminology, illegal advertising and financial-promotion claims, abolished grading terms, and broken VND/date/Unicode formatting, with a dependency-free validator.",
+  "version": "2.2.0",
+  "description": "Agent Skills for native-quality Vietnamese (vi-VN) writing across landing pages, engineering and product docs, marketing and sales, regulated finance, and school and academic writing, plus a Vietnamese humanizer that strips AI tells and matches the sender's voice in drafts, edits and chat. Fixes translationese, wrong register, calqued terminology, illegal advertising and financial-promotion claims, abolished grading terms, and broken VND/date/Unicode formatting, with a dependency-free validator.",
   "author": {
     "name": "HDShinobi",
     "url": "https://github.com/HDShinobi/ai-agentic-kit"
@@ -26,6 +26,7 @@
     "education",
     "compliance",
     "translation",
+    "humanizer",
     "linter"
   ]
 }

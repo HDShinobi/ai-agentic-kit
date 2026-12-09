@@ -11,7 +11,7 @@ metadata:
 ---
 
 <!-- kit -->
-> When the text is Vietnamese (vi-VN) and the `aak-vietnamese` plugin is enabled, run this skill first for structure-level AI tells, then invoke the matching `vietnamese-*` skill for language correctness (translationese, register/pronouns, terminology, NFC). If it is not enabled, proceed normally.
+> When the text is Vietnamese (vi-VN) and the `aak-vietnamese` plugin is enabled, use its `vietnamese-humanizer` skill instead of this one (it carries the same structure-level tells plus Vietnamese translationese, xưng hô and chat voice), and invoke the matching `vietnamese-*` domain skill for advertising law, terminology and locale formatting. If it is not enabled, proceed normally.
 
 # Humanizer: remove AI writing patterns
 
